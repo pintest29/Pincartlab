@@ -4,7 +4,7 @@
   2) Set CONVERSION_API_PROXY_URL only when you have a secure server-side proxy.
      Never put an API access token in this browser file or in a GitHub Pages repo.
 */
-const PINTEREST_TAG_ID = '';
+const PINTEREST_TAG_ID = '2613210493636';
 const CONVERSION_API_PROXY_URL = '';
 
 const products = [
